@@ -1,12 +1,16 @@
 # oxbot ready-made bots
 
-The bots families can add from **Explore bots** in [oxbot](https://github.com/jay-rajan/oxbot).
-One Markdown file per bot in [`bots/`](bots); the format is in [FORMAT.md](FORMAT.md).
+Starter bots for [oxbot](https://github.com/jay-rajan/oxbot), and the format
+every ready-made bot is written in ([FORMAT.md](FORMAT.md)). One Markdown file
+per bot in [`bots/`](bots).
 
-Every oxbot home reads this repo's `bots/` folder on GitHub now and then, keeps
-a copy, and shows what it found in Explore. A family that already added a bot
-sees "Update available" when its file here changes, and chooses whether to take
-the new instructions.
+oxbot on your own Mac reads this repo's `bots/` folder on GitHub now and then,
+keeps a copy, and shows what it found in Explore. A family that already added a
+bot sees "Update available" when its file here changes, and chooses whether to
+take the new instructions.
+
+Oxbot Family (the cloud service) has its own, larger catalog of ready-made
+bots, kept with the service.
 
 Changes here reach every family, so each one is reviewed like code: plain words,
 nothing personal, and never buying, booking, posting or messaging anyone without
